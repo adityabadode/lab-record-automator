@@ -1,0 +1,19 @@
+[
+  {
+    "aim": "To write a Java program to print the Fibonacci series up to n terms",
+    "theory": "The Fibonacci series is a sequence of numbers where each number is the sum of the two preceding ones, starting from 0 and 1. The sequence begins as 0, 1, 1, 2, 3, 5, 8, 13, and so on. This series appears frequently in mathematics and nature, such as in the arrangement of leaves on a stem or the spiral patterns of shells. The iterative approach to generate Fibonacci numbers has a time complexity of O(n) and space complexity of O(1).",
+    "algorithm": [
+      "Start",
+      "Declare and initialize n (number of terms) with a static value",
+      "Initialize first term (a) as 0 and second term (b) as 1",
+      "Print the first term (a)",
+      "Use a loop from 2 to n",
+      "In each iteration, print the second term (b)",
+      "Calculate next term as sum of a and b",
+      "Update a to b and b to next term",
+      "Stop"
+    ],
+    "code": "public class LabExperiment {\n    public static void main(String[] args) {\n        int n = 10;\n        int a = 0, b = 1;\n        \n        System.out.println(\"Fibonacci Series up to \" + n + \" terms:\");\n        System.out.print(a + \" \");\n        \n        for (int i = 2; i <= n; i++) {\n            System.out.print(b + \" \");\n            int next = a + b;\n            a = b;\n            b = next;\n        }\n        \n        System.out.println();\n    }\n}",
+    "conclusion": "The program successfully generates and displays the Fibonacci series up to n terms using an iterative approach with optimal time and space complexity."
+  }
+]
